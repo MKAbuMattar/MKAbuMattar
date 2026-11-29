@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Dev Tip] Kubernetes Monitoring with Prometheus and Grafana: Metrics, Dashboards, and Alerts](https://mkabumattar.com/devtips/post/kubernetes-monitoring-prometheus-grafana-dashboards/)
 - [[Code Snippet] Bash Argument Parsing with getopts: Build CLI Scripts with Flags and Options](https://mkabumattar.com/codesnippets/post/bash-argument-parsing-getopts-cli-flags/)
 - [[Cheatsheet] Nginx](https://mkabumattar.com/cheatsheets/nginx/)
 - [[Blog] Securing Kubernetes Workloads: Pod Security Admission, OPA Gatekeeper, and Kyverno Compared](https://mkabumattar.com/blog/post/kubernetes-workload-security-psa-opa-kyverno/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Incident] Five Minutes of 500s, Caused by Someone Being Careful](https://mkabumattar.com/incidents/post/all-at-once-deploy-five-minute-outage/)
 - [[Quiz] Swift &amp; iOS: App Development Fundamentals](https://mkabumattar.com/quizzes/post/swift-ios-fundamentals-quiz/)
 - [[Incident] A Resignation, and Nine Days to Answer One Question](https://mkabumattar.com/incidents/post/vault-departure-nine-day-access-audit/)
-- [[Case Study] From Blue-Green to Progressive Delivery with Argo Rollouts](https://mkabumattar.com/case-studies/post/progressive-delivery-argo-rollouts/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
