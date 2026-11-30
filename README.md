@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Cheatsheet] PromQL](https://mkabumattar.com/cheatsheets/promql/)
 - [[Dev Tip] Kubernetes Monitoring with Prometheus and Grafana: Metrics, Dashboards, and Alerts](https://mkabumattar.com/devtips/post/kubernetes-monitoring-prometheus-grafana-dashboards/)
 - [[Code Snippet] Bash Argument Parsing with getopts: Build CLI Scripts with Flags and Options](https://mkabumattar.com/codesnippets/post/bash-argument-parsing-getopts-cli-flags/)
 - [[Cheatsheet] Nginx](https://mkabumattar.com/cheatsheets/nginx/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Roadmap] Java &amp; Spring Developer Beginner to Expert](https://mkabumattar.com/roadmaps/post/java-spring-developer-roadmap/)
 - [[Incident] Five Minutes of 500s, Caused by Someone Being Careful](https://mkabumattar.com/incidents/post/all-at-once-deploy-five-minute-outage/)
 - [[Quiz] Swift &amp; iOS: App Development Fundamentals](https://mkabumattar.com/quizzes/post/swift-ios-fundamentals-quiz/)
-- [[Incident] A Resignation, and Nine Days to Answer One Question](https://mkabumattar.com/incidents/post/vault-departure-nine-day-access-audit/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
