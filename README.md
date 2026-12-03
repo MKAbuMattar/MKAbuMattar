@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Flashcards] Certified Kubernetes Application Developer &lpar;CKAD&rpar; Flashcards](https://mkabumattar.com/flashcards/post/kubernetes-application-developer-ckad-flashcards/)
 - [[Code Snippet] Python Subprocess: Run Shell Commands Safely and Capture Output](https://mkabumattar.com/codesnippets/post/python-subprocess-run-shell-commands-safely/)
 - [[Cheatsheet] PromQL](https://mkabumattar.com/cheatsheets/promql/)
 - [[Dev Tip] Kubernetes Monitoring with Prometheus and Grafana: Metrics, Dashboards, and Alerts](https://mkabumattar.com/devtips/post/kubernetes-monitoring-prometheus-grafana-dashboards/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Cheatsheet] Nginx](https://mkabumattar.com/cheatsheets/nginx/)
 - [[Blog] Securing Kubernetes Workloads: Pod Security Admission, OPA Gatekeeper, and Kyverno Compared](https://mkabumattar.com/blog/post/kubernetes-workload-security-psa-opa-kyverno/)
 - [[Roadmap] Java &amp; Spring Developer Beginner to Expert](https://mkabumattar.com/roadmaps/post/java-spring-developer-roadmap/)
-- [[Incident] Five Minutes of 500s, Caused by Someone Being Careful](https://mkabumattar.com/incidents/post/all-at-once-deploy-five-minute-outage/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
