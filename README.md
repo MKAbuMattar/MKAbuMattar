@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Glossary] Git and Version Control Glossary](https://mkabumattar.com/glossary/post/git-and-version-control/)
 - [[Flashcards] Certified Kubernetes Application Developer &lpar;CKAD&rpar; Flashcards](https://mkabumattar.com/flashcards/post/kubernetes-application-developer-ckad-flashcards/)
 - [[Code Snippet] Python Subprocess: Run Shell Commands Safely and Capture Output](https://mkabumattar.com/codesnippets/post/python-subprocess-run-shell-commands-safely/)
 - [[Cheatsheet] PromQL](https://mkabumattar.com/cheatsheets/promql/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Code Snippet] Bash Argument Parsing with getopts: Build CLI Scripts with Flags and Options](https://mkabumattar.com/codesnippets/post/bash-argument-parsing-getopts-cli-flags/)
 - [[Cheatsheet] Nginx](https://mkabumattar.com/cheatsheets/nginx/)
 - [[Blog] Securing Kubernetes Workloads: Pod Security Admission, OPA Gatekeeper, and Kyverno Compared](https://mkabumattar.com/blog/post/kubernetes-workload-security-psa-opa-kyverno/)
-- [[Roadmap] Java &amp; Spring Developer Beginner to Expert](https://mkabumattar.com/roadmaps/post/java-spring-developer-roadmap/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
