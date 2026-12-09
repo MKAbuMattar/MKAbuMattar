@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Blog] Developer Productivity Metrics That Actually Matter: DORA, SPACE, and DevEx Explained](https://mkabumattar.com/blog/post/developer-productivity-metrics-dora-space-devex/)
 - [[Roadmap] AWS Cloud Engineer Roadmap](https://mkabumattar.com/roadmaps/post/aws-cloud-engineer-roadmap/)
 - [[Quiz] Angular: Components, Signals, and Change Detection](https://mkabumattar.com/quizzes/post/angular-fundamentals-quiz/)
 - [[Blog] Git SSH Keys for GitHub, GitLab, and Bitbucket on Linux](https://mkabumattar.com/blog/post/git-ssh-keys-for-github-gitlab-and-bitbucket-on-linux/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Glossary] Git and Version Control Glossary](https://mkabumattar.com/glossary/post/git-and-version-control/)
 - [[Flashcards] Certified Kubernetes Application Developer &lpar;CKAD&rpar; Flashcards](https://mkabumattar.com/flashcards/post/kubernetes-application-developer-ckad-flashcards/)
 - [[Code Snippet] Python Subprocess: Run Shell Commands Safely and Capture Output](https://mkabumattar.com/codesnippets/post/python-subprocess-run-shell-commands-safely/)
-- [[Cheatsheet] PromQL](https://mkabumattar.com/cheatsheets/promql/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
