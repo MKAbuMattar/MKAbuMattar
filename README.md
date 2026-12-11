@@ -80,11 +80,11 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#225](https://github.com/quenchworks/images/issues/225) in [quenchworks/images](https://github.com/quenchworks/images)
-2. ❗ Opened issue [#225](https://github.com/quenchworks/images/issues/225) in [quenchworks/images](https://github.com/quenchworks/images)
-3. 🗣 Commented on [#186](https://github.com/quenchworks/images/issues/186#issuecomment-7568932226) in [quenchworks/images](https://github.com/quenchworks/images)
-4. 🗣 Commented on [#186](https://github.com/quenchworks/images/issues/186#issuecomment-7568531890) in [quenchworks/images](https://github.com/quenchworks/images)
-5. 🔒 Closed issue [#224](https://github.com/quenchworks/images/issues/224) in [quenchworks/images](https://github.com/quenchworks/images)
+1. 🗣 Commented on [#73](https://github.com/quenchworks/charts/issues/73#issuecomment-7593067200) in [quenchworks/charts](https://github.com/quenchworks/charts)
+2. 🔒 Closed issue [#73](https://github.com/quenchworks/charts/issues/73) in [quenchworks/charts](https://github.com/quenchworks/charts)
+3. 🗣 Commented on [#73](https://github.com/quenchworks/charts/issues/73#issuecomment-7592788914) in [quenchworks/charts](https://github.com/quenchworks/charts)
+4. ❗ Opened issue [#73](https://github.com/quenchworks/charts/issues/73) in [quenchworks/charts](https://github.com/quenchworks/charts)
+5. 🔒 Closed issue [#240](https://github.com/quenchworks/images/issues/240) in [quenchworks/images](https://github.com/quenchworks/images)
 <!--END_SECTION:activity-->
 
 ---
