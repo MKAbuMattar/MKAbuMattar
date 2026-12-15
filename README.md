@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Cheatsheet] npm](https://mkabumattar.com/cheatsheets/npm/)
 - [[Flashcards] DevOps Concepts Intermediate Flashcards](https://mkabumattar.com/flashcards/post/devops-concepts-intermediate-flashcards/)
 - [[Dev Tip] Pre-Commit Hooks: Automate Code Quality Checks Before Every Git Commit](https://mkabumattar.com/devtips/post/pre-commit-hooks-automate-code-quality-checks/)
 - [[Blog] Developer Productivity Metrics That Actually Matter: DORA, SPACE, and DevEx Explained](https://mkabumattar.com/blog/post/developer-productivity-metrics-dora-space-devex/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Quiz] Angular: Components, Signals, and Change Detection](https://mkabumattar.com/quizzes/post/angular-fundamentals-quiz/)
 - [[Blog] Git SSH Keys for GitHub, GitLab, and Bitbucket on Linux](https://mkabumattar.com/blog/post/git-ssh-keys-for-github-gitlab-and-bitbucket-on-linux/)
 - [[Blog] Git SSH Keys for GitHub, GitLab, and Bitbucket on Windows](https://mkabumattar.com/blog/post/git-ssh-keys-for-github-gitlab-and-bitbucket-on-windows/)
-- [[Glossary] Git and Version Control Glossary](https://mkabumattar.com/glossary/post/git-and-version-control/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
