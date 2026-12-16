@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Code Snippet] AWS Lambda Function URLs: Invoke Lambdas Over HTTPS Without API Gateway](https://mkabumattar.com/codesnippets/post/aws-lambda-function-url-https-invoke/)
 - [[Cheatsheet] npm](https://mkabumattar.com/cheatsheets/npm/)
 - [[Flashcards] DevOps Concepts Intermediate Flashcards](https://mkabumattar.com/flashcards/post/devops-concepts-intermediate-flashcards/)
 - [[Dev Tip] Pre-Commit Hooks: Automate Code Quality Checks Before Every Git Commit](https://mkabumattar.com/devtips/post/pre-commit-hooks-automate-code-quality-checks/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Roadmap] AWS Cloud Engineer Roadmap](https://mkabumattar.com/roadmaps/post/aws-cloud-engineer-roadmap/)
 - [[Quiz] Angular: Components, Signals, and Change Detection](https://mkabumattar.com/quizzes/post/angular-fundamentals-quiz/)
 - [[Blog] Git SSH Keys for GitHub, GitLab, and Bitbucket on Linux](https://mkabumattar.com/blog/post/git-ssh-keys-for-github-gitlab-and-bitbucket-on-linux/)
-- [[Blog] Git SSH Keys for GitHub, GitLab, and Bitbucket on Windows](https://mkabumattar.com/blog/post/git-ssh-keys-for-github-gitlab-and-bitbucket-on-windows/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
