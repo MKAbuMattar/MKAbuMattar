@@ -80,11 +80,11 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#91](https://github.com/quenchworks/charts/issues/91) in [quenchworks/charts](https://github.com/quenchworks/charts)
-2. 🔒 Closed issue [#31](https://github.com/quenchworks/unthrottle/issues/31) in [quenchworks/unthrottle](https://github.com/quenchworks/unthrottle)
-3. 🗣 Commented on [#31](https://github.com/quenchworks/unthrottle/issues/31#issuecomment-7730215620) in [quenchworks/unthrottle](https://github.com/quenchworks/unthrottle)
-4. 🔒 Closed issue [#30](https://github.com/quenchworks/unthrottle/issues/30) in [quenchworks/unthrottle](https://github.com/quenchworks/unthrottle)
-5. 🗣 Commented on [#30](https://github.com/quenchworks/unthrottle/issues/30#issuecomment-7730210622) in [quenchworks/unthrottle](https://github.com/quenchworks/unthrottle)
+1. ❗ Opened issue [#312](https://github.com/quenchworks/images/issues/312) in [quenchworks/images](https://github.com/quenchworks/images)
+2. 🗣 Commented on [#311](https://github.com/quenchworks/images/issues/311#issuecomment-7760652535) in [quenchworks/images](https://github.com/quenchworks/images)
+3. ❗ Opened issue [#311](https://github.com/quenchworks/images/issues/311) in [quenchworks/images](https://github.com/quenchworks/images)
+4. 🗣 Commented on [#310](https://github.com/quenchworks/images/issues/310#issuecomment-7760274753) in [quenchworks/images](https://github.com/quenchworks/images)
+5. ❗ Opened issue [#310](https://github.com/quenchworks/images/issues/310) in [quenchworks/images](https://github.com/quenchworks/images)
 <!--END_SECTION:activity-->
 
 ---
