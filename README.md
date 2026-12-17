@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Case Study] Scaling WebSockets to 1M Concurrent Connections](https://mkabumattar.com/case-studies/post/scaling-websockets-1m-connections/)
 - [[Incident] Anatomy of a Poison Message](https://mkabumattar.com/incidents/post/anatomy-poison-message-queue/)
 - [[Code Snippet] AWS Lambda Function URLs: Invoke Lambdas Over HTTPS Without API Gateway](https://mkabumattar.com/codesnippets/post/aws-lambda-function-url-https-invoke/)
 - [[Cheatsheet] npm](https://mkabumattar.com/cheatsheets/npm/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Dev Tip] Pre-Commit Hooks: Automate Code Quality Checks Before Every Git Commit](https://mkabumattar.com/devtips/post/pre-commit-hooks-automate-code-quality-checks/)
 - [[Blog] Developer Productivity Metrics That Actually Matter: DORA, SPACE, and DevEx Explained](https://mkabumattar.com/blog/post/developer-productivity-metrics-dora-space-devex/)
 - [[Roadmap] AWS Cloud Engineer Roadmap](https://mkabumattar.com/roadmaps/post/aws-cloud-engineer-roadmap/)
-- [[Quiz] Angular: Components, Signals, and Change Detection](https://mkabumattar.com/quizzes/post/angular-fundamentals-quiz/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
