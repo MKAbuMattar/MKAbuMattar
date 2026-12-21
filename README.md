@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Glossary] Security &amp; DevSecOps Glossary](https://mkabumattar.com/glossary/post/security-and-devsecops/)
 - [[Visual Guide] The Docker you use every day](https://mkabumattar.com/visual-guides/post/docker-everyday/)
 - [[Case Study] Scaling WebSockets to 1M Concurrent Connections](https://mkabumattar.com/case-studies/post/scaling-websockets-1m-connections/)
 - [[Incident] Anatomy of a Poison Message](https://mkabumattar.com/incidents/post/anatomy-poison-message-queue/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Cheatsheet] npm](https://mkabumattar.com/cheatsheets/npm/)
 - [[Flashcards] DevOps Concepts Intermediate Flashcards](https://mkabumattar.com/flashcards/post/devops-concepts-intermediate-flashcards/)
 - [[Dev Tip] Pre-Commit Hooks: Automate Code Quality Checks Before Every Git Commit](https://mkabumattar.com/devtips/post/pre-commit-hooks-automate-code-quality-checks/)
-- [[Blog] Developer Productivity Metrics That Actually Matter: DORA, SPACE, and DevEx Explained](https://mkabumattar.com/blog/post/developer-productivity-metrics-dora-space-devex/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
