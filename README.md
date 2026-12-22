@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Quiz] Svelte &amp; SvelteKit: Compiler-First Frontend](https://mkabumattar.com/quizzes/post/svelte-sveltekit-fundamentals-quiz/)
 - [[Glossary] Security &amp; DevSecOps Glossary](https://mkabumattar.com/glossary/post/security-and-devsecops/)
 - [[Visual Guide] The Docker you use every day](https://mkabumattar.com/visual-guides/post/docker-everyday/)
 - [[Case Study] Scaling WebSockets to 1M Concurrent Connections](https://mkabumattar.com/case-studies/post/scaling-websockets-1m-connections/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Code Snippet] AWS Lambda Function URLs: Invoke Lambdas Over HTTPS Without API Gateway](https://mkabumattar.com/codesnippets/post/aws-lambda-function-url-https-invoke/)
 - [[Cheatsheet] npm](https://mkabumattar.com/cheatsheets/npm/)
 - [[Flashcards] DevOps Concepts Intermediate Flashcards](https://mkabumattar.com/flashcards/post/devops-concepts-intermediate-flashcards/)
-- [[Dev Tip] Pre-Commit Hooks: Automate Code Quality Checks Before Every Git Commit](https://mkabumattar.com/devtips/post/pre-commit-hooks-automate-code-quality-checks/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
