@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Roadmap] Azure Cloud Engineer Roadmap](https://mkabumattar.com/roadmaps/post/azure-cloud-engineer-roadmap/)
 - [[Quiz] Svelte &amp; SvelteKit: Compiler-First Frontend](https://mkabumattar.com/quizzes/post/svelte-sveltekit-fundamentals-quiz/)
 - [[Glossary] Security &amp; DevSecOps Glossary](https://mkabumattar.com/glossary/post/security-and-devsecops/)
 - [[Visual Guide] The Docker you use every day](https://mkabumattar.com/visual-guides/post/docker-everyday/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Incident] Anatomy of a Poison Message](https://mkabumattar.com/incidents/post/anatomy-poison-message-queue/)
 - [[Code Snippet] AWS Lambda Function URLs: Invoke Lambdas Over HTTPS Without API Gateway](https://mkabumattar.com/codesnippets/post/aws-lambda-function-url-https-invoke/)
 - [[Cheatsheet] npm](https://mkabumattar.com/cheatsheets/npm/)
-- [[Flashcards] DevOps Concepts Intermediate Flashcards](https://mkabumattar.com/flashcards/post/devops-concepts-intermediate-flashcards/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
