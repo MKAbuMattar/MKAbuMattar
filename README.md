@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Dev Tip] AWS CloudWatch Alarms and Dashboards: Practical Monitoring Without Third-Party Tools](https://mkabumattar.com/devtips/post/aws-cloudwatch-alarms-dashboards-practical-monitoring/)
 - [[Blog] WebSockets vs. Server-Sent Events vs. Long Polling: Choosing the Right Real-Time Strategy](https://mkabumattar.com/blog/post/websockets-vs-sse-vs-long-polling-real-time/)
 - [[Roadmap] Azure Cloud Engineer Roadmap](https://mkabumattar.com/roadmaps/post/azure-cloud-engineer-roadmap/)
 - [[Quiz] Svelte &amp; SvelteKit: Compiler-First Frontend](https://mkabumattar.com/quizzes/post/svelte-sveltekit-fundamentals-quiz/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Visual Guide] The Docker you use every day](https://mkabumattar.com/visual-guides/post/docker-everyday/)
 - [[Case Study] Scaling WebSockets to 1M Concurrent Connections](https://mkabumattar.com/case-studies/post/scaling-websockets-1m-connections/)
 - [[Incident] Anatomy of a Poison Message](https://mkabumattar.com/incidents/post/anatomy-poison-message-queue/)
-- [[Code Snippet] AWS Lambda Function URLs: Invoke Lambdas Over HTTPS Without API Gateway](https://mkabumattar.com/codesnippets/post/aws-lambda-function-url-https-invoke/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
