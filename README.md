@@ -62,6 +62,7 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
+- [[Code Snippet] Verify HMAC Webhook Signatures Without the Three Classic Bugs](https://mkabumattar.com/codesnippets/post/verify-hmac-webhook-signatures/)
 - [[Cheatsheet] OAuth 2.0, OIDC &amp; JWT](https://mkabumattar.com/cheatsheets/oauth-oidc-jwt/)
 - [[Flashcards] TypeScript Intermediate Flashcards](https://mkabumattar.com/flashcards/post/typescript-intermediate-flashcards/)
 - [[Dev Tip] AWS CloudWatch Alarms and Dashboards: Practical Monitoring Without Third-Party Tools](https://mkabumattar.com/devtips/post/aws-cloudwatch-alarms-dashboards-practical-monitoring/)
@@ -69,7 +70,6 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 - [[Roadmap] Azure Cloud Engineer Roadmap](https://mkabumattar.com/roadmaps/post/azure-cloud-engineer-roadmap/)
 - [[Quiz] Svelte &amp; SvelteKit: Compiler-First Frontend](https://mkabumattar.com/quizzes/post/svelte-sveltekit-fundamentals-quiz/)
 - [[Glossary] Security &amp; DevSecOps Glossary](https://mkabumattar.com/glossary/post/security-and-devsecops/)
-- [[Visual Guide] The Docker you use every day](https://mkabumattar.com/visual-guides/post/docker-everyday/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
