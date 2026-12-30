@@ -62,14 +62,14 @@ DevOps engineer with 6+ years on cloud automation and fintech infrastructure. I 
 </picture>
 
 <!-- BLOG-POST-LIST:START -->
-- [[Code Snippet] Verify HMAC Webhook Signatures Without the Three Classic Bugs](https://mkabumattar.com/codesnippets/post/verify-hmac-webhook-signatures/)
-- [[Cheatsheet] OAuth 2.0, OIDC &amp; JWT](https://mkabumattar.com/cheatsheets/oauth-oidc-jwt/)
-- [[Flashcards] TypeScript Intermediate Flashcards](https://mkabumattar.com/flashcards/post/typescript-intermediate-flashcards/)
-- [[Dev Tip] AWS CloudWatch Alarms and Dashboards: Practical Monitoring Without Third-Party Tools](https://mkabumattar.com/devtips/post/aws-cloudwatch-alarms-dashboards-practical-monitoring/)
-- [[Blog] WebSockets vs. Server-Sent Events vs. Long Polling: Choosing the Right Real-Time Strategy](https://mkabumattar.com/blog/post/websockets-vs-sse-vs-long-polling-real-time/)
-- [[Roadmap] Azure Cloud Engineer Roadmap](https://mkabumattar.com/roadmaps/post/azure-cloud-engineer-roadmap/)
-- [[Quiz] Svelte &amp; SvelteKit: Compiler-First Frontend](https://mkabumattar.com/quizzes/post/svelte-sveltekit-fundamentals-quiz/)
-- [[Glossary] Security &amp; DevSecOps Glossary](https://mkabumattar.com/glossary/post/security-and-devsecops/)
+- [[Incident] Anatomy of an Idempotency Gap](https://incidents.mkabumattar.com/post/anatomy-idempotency-gap-double-charge)
+- [[Code Snippet] Verify HMAC Webhook Signatures Without the Three Classic Bugs](https://codesnippets.mkabumattar.com/post/verify-hmac-webhook-signatures)
+- [[Cheatsheet] OAuth 2.0, OIDC &amp; JWT](https://cheatsheets.mkabumattar.com/oauth-oidc-jwt)
+- [[Flashcards] TypeScript Intermediate Flashcards](https://flashcards.mkabumattar.com/post/typescript-intermediate-flashcards)
+- [[Dev Tip] AWS CloudWatch Alarms and Dashboards: Practical Monitoring Without Third-Party Tools](https://devtips.mkabumattar.com/post/aws-cloudwatch-alarms-dashboards-practical-monitoring)
+- [[Blog] WebSockets vs. Server-Sent Events vs. Long Polling: Choosing the Right Real-Time Strategy](https://blog.mkabumattar.com/post/websockets-vs-sse-vs-long-polling-real-time)
+- [[Roadmap] Azure Cloud Engineer Roadmap](https://roadmaps.mkabumattar.com/post/azure-cloud-engineer-roadmap)
+- [[Quiz] Svelte &amp; SvelteKit: Compiler-First Frontend](https://quizzes.mkabumattar.com/post/svelte-sveltekit-fundamentals-quiz)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://mkabumattar.com/blog">Read more →</a></sub>
